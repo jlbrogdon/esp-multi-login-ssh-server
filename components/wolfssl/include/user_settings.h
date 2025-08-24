@@ -152,7 +152,9 @@
  *  and "access an actual file system via SFTP/SCP" vs WOLFSSH_NO_FILESYSTEM
  *  we'll typically have neither on an embedded device:
  */
-#define NO_FILESYSTEM
+#undef NO_FILESYSTEM
+
+#define WOLFSSH_SCP
 
 #define HAVE_AESGCM
 
